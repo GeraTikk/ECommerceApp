@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECommerceApp.Core", "ECommerceApp.Core\ECommerceApp.Core.csproj", "{1A9577B1-D736-46E9-A4AC-76CEB8049CBA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECommerceApp.Data", "ECommerceApp.Data\ECommerceApp.Data.csproj", "{04C0ED91-4203-4231-833E-D4189AE4BE66}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ECommerceApp.Tests", "ECommerceApp.Tests\ECommerceApp.Tests.csproj", "{79E3BD38-8180-4F10-B3E2-B49BE653FD2D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A9577B1-D736-46E9-A4AC-76CEB8049CBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A9577B1-D736-46E9-A4AC-76CEB8049CBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A9577B1-D736-46E9-A4AC-76CEB8049CBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A9577B1-D736-46E9-A4AC-76CEB8049CBA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{04C0ED91-4203-4231-833E-D4189AE4BE66}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04C0ED91-4203-4231-833E-D4189AE4BE66}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04C0ED91-4203-4231-833E-D4189AE4BE66}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04C0ED91-4203-4231-833E-D4189AE4BE66}.Release|Any CPU.Build.0 = Release|Any CPU
+		{79E3BD38-8180-4F10-B3E2-B49BE653FD2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79E3BD38-8180-4F10-B3E2-B49BE653FD2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79E3BD38-8180-4F10-B3E2-B49BE653FD2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79E3BD38-8180-4F10-B3E2-B49BE653FD2D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

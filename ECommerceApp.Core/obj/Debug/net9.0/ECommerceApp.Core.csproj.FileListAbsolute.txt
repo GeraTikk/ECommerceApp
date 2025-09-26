@@ -1,0 +1,11 @@
+D:\Coding\C#\ECommerceApp\ECommerceApp.Core\bin\Debug\net9.0\ECommerceApp.Core.deps.json
+D:\Coding\C#\ECommerceApp\ECommerceApp.Core\bin\Debug\net9.0\ECommerceApp.Core.dll
+D:\Coding\C#\ECommerceApp\ECommerceApp.Core\bin\Debug\net9.0\ECommerceApp.Core.pdb
+D:\Coding\C#\ECommerceApp\ECommerceApp.Core\obj\Debug\net9.0\ECommerceApp.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Coding\C#\ECommerceApp\ECommerceApp.Core\obj\Debug\net9.0\ECommerceApp.Core.AssemblyInfoInputs.cache
+D:\Coding\C#\ECommerceApp\ECommerceApp.Core\obj\Debug\net9.0\ECommerceApp.Core.AssemblyInfo.cs
+D:\Coding\C#\ECommerceApp\ECommerceApp.Core\obj\Debug\net9.0\ECommerceApp.Core.csproj.CoreCompileInputs.cache
+D:\Coding\C#\ECommerceApp\ECommerceApp.Core\obj\Debug\net9.0\ECommerceApp.Core.dll
+D:\Coding\C#\ECommerceApp\ECommerceApp.Core\obj\Debug\net9.0\refint\ECommerceApp.Core.dll
+D:\Coding\C#\ECommerceApp\ECommerceApp.Core\obj\Debug\net9.0\ECommerceApp.Core.pdb
+D:\Coding\C#\ECommerceApp\ECommerceApp.Core\obj\Debug\net9.0\ref\ECommerceApp.Core.dll
